@@ -3,6 +3,7 @@
 一个面向精确点击场景的 Android 工具：支持创建**多个点击点位**，每个点位对应一个可拖动的**悬浮按钮**；每点位可单独设置点击次数、间隔与自定义悬浮窗文本；支持 **Root 一键激活**；长按悬浮按钮可在任意界面直接打开该点位的全屏准星界面，可视化逐像素微调位置。
 
 仓库地址：https://github.com/ZhoJAVA/TapPoint  
+下载 APK（v2.2 Debug）：https://github.com/ZhoJAVA/TapPoint/releases/tag/v2.2  
 开源许可证：MIT
 
 应用名：`精准点击`  

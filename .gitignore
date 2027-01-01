@@ -11,3 +11,4 @@ captures/
 AGENTS.md
 screenshots/
 *.apk
+dist/
