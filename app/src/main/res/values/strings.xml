@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">精准点击</string>
+    <string name="accessibility_service_label">精准点击 · 自动点击</string>
+    <string name="accessibility_service_description">仅当您在应用中点击悬浮按钮时，在您设定的屏幕坐标执行已设置次数的点击手势。本服务不读取屏幕内容，也不会自动启动。</string>
+</resources>
